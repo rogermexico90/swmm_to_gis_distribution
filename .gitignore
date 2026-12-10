@@ -1,0 +1,7 @@
+# Deny new staging files by default until a release is explicitly reviewed.
+*
+!.gitignore
+!README.md
+!SECURITY.md
+# Add precise file allowlist entries (including parent directories) only after approval.
+# Git ignore rules are not access control and do not affect files already tracked.
